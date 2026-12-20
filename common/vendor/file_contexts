@@ -230,6 +230,7 @@
 
 /sys/class/codec_mm/config                           u:object_r:sysfs_media:s0
 /sys/class/codec_mm/tvp_enable                       u:object_r:sysfs_media:s0
+/sys/class/codec_mm/tvp_region                       u:object_r:sysfs_media:s0
 /sys/module/am_vecm/parameters(/.*)?                 u:object_r:sysfs_amvecm:s0
 /sys/module/amvdec_(.*)/parameters(/.*)?             u:object_r:sysfs_amvdec:s0
 
